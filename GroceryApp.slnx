@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/server/">
+    <Project Path="server/GroceryApp.Api/GroceryApp.Api.csproj" />
+    <Project Path="server/GroceryApp.Application/GroceryApp.Application.csproj" />
+    <Project Path="server/GroceryApp.Domain/GroceryApp.Domain.csproj" />
+    <Project Path="server/GroceryApp.Infrastructure/GroceryApp.Infrastructure.csproj" />
+  </Folder>
+</Solution>
